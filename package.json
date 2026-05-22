@@ -1,0 +1,15 @@
+{
+  "name": "jupiter-toys-automation",
+  "version": "1.0.0",
+  "description": "Playwright automation tests for Jupiter Toys",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.45.0",
+    "@types/node": "^22.15.31",
+    "typescript": "^5.5.0"
+  }
+}
